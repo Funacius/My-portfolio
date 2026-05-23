@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Thai.Portfolio
+
+A modern software engineer portfolio for Bui Quoc Thai, built to present project work, engineering strengths, skills, and contact information in a recruiter-friendly format.
+
+## Overview
+
+This portfolio focuses on a clean dark interface, minimal motion, and engineering-oriented content. It highlights Thai's background as a HCMUT student, full-stack and backend project experience, database thinking, and readiness for internship opportunities from June 2026.
+
+## Built With
+
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- Framer Motion
+- TypeScript
+
+## Main Sections
+
+- Hero with a code-style engineer profile card
+- About section with recruiter-focused strength cards
+- Featured Projects
+- Grouped Skills
+- Experience
+- Architecture Thinking
+- Contact
+
+## Featured Projects
+
+- Smart Irrigation System / YoloFarm: full-stack agriculture platform work involving React dashboards, API integration, IoT data flows, MQTT, MongoDB, and Express.
+- Task Management Database System: database-centered task management project with frontend implementation, schema-oriented workflows, labels, checklists, custom fields, and activity feeds.
+- IRMS: enterprise information and HR management system with RESTful APIs, payroll, attendance, performance modules, and centralized operational data.
+
+Additional technical builds include Aim Trainer and Cutting Stock Optimization.
+
+## Notable Features
+
+- Responsive dark theme with modern engineering aesthetic
+- Framer Motion section reveals and card animations
+- Grouped skill cards for faster recruiter scanning
+- Header profile menu for email, phone, LinkedIn, and GitHub
+- Copy-to-clipboard contact buttons for email and phone
+- Animated contact copy feedback where the value moves up, `Copied` appears, then the value returns from below
+- Offline-friendly build using system fonts instead of remote font fetching
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Available Scripts
 
-## Learn More
+```bash
+npm run dev
+npm run build
+npm run start
+npm run lint
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Production Build
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Create an optimized production build:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+```
 
-## Deploy on Vercel
+## Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```text
+app/
+  globals.css
+  layout.tsx
+  page.tsx
+public/
+package.json
+package-lock.json
+README.md
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+
+This is a Next.js project, so no Python `requirements.txt` file is needed. All required packages are managed through `package.json` and `package-lock.json`.
